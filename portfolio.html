@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Portfolio - Ticket Sales</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f4f4f4;
+    }
+    header {
+      background: #333;
+      color: #fff;
+      padding: 20px;
+      text-align: center;
+    }
+    nav a {
+      color: #fff;
+      margin: 0 15px;
+      text-decoration: none;
+    }
+    section {
+      padding: 30px;
+      max-width: 800px;
+      margin: auto;
+      background: #fff;
+      margin-top: 20px;
+      border-radius: 10px;
+    }
+    h2 {
+      color: #333;
+    }
+    .ticket-form {
+      margin-top: 20px;
+    }
+    input, select, button {
+      display: block;
+      margin: 10px 0;
+      padding: 10px;
+      width: 100%;
+      max-width: 400px;
+    }
+    button {
+      background: #28a745;
+      color: #fff;
+      border: none;
+      cursor: pointer;
+      font-size: 16px;
+    }
+    button:hover {
+      background: #218838;
+    }
+
+  
+  </style>
+</head>
+<body>
+  <header>
+    <h1>FANS VIP PORTFOLIO</h1>
+    <p>General Ticket Sales| Fan cards | other Special benfits</p>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#tickets">Tickets</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section id="about">
+    <h2>Welcome!</h2>
+    <p>✨ Welcome to the Special VIP Portfolio ✨
+This is not just an ordinary portfolio — it’s a special VIP experience created exclusively for my most valued fans. Here, you’ll get access to unique projects, behind-the-scenes creativity, and exclusive updates made just for you.
+
+Being part of this space means you’re not just a fan, you’re family — someone who supports, inspires, and motivates me to keep creating. This portfolio is my way of giving back, sharing my journey, and letting you enjoy the best of what I do in a more personal and premium way.
+
+Only special fans deserve this special access — and that’s exactly who you are. 💎.
+
+    </p>
+  </section>
+
+  <section id="projects">
+    <h2>VIP PACKAGE:</h2>
+    <p>- Special Vip ticket to concerts</p>
+    <p>- Fan cards</p>
+  </section>
+
+    <section id="projects">
+    <h2>FAMILY BASED PACKAGE:</h2>
+    <p>- Special Vip ticket to concerts</p>
+    <p>- Fan cards</p>
+    <p>- Direct Contact to the artiste</p>
+    <p>- General support and care from artiste management e.t.c</p>
+  </section>
+
+   <section class="ticket form"
+ <h2>Buy Tickets</h2>
+<p>Get your tickets to my upcoming event!</p>
+
+<form class="ticket-form" action="form.html" method="GET">
+  <select required>
+    <option value="VIP">VIP - $200</option>
+    <option value="FAMILY">Family Based - $400</option>
+  </select>
+
+  <br><br>
+  <button type="submit">Buy Ticket</button>
+  </form>
+</section>
+
+  <!-- Ticket Template (hidden at first) -->
+  <div id="ticket" style="display:none; padding:20px; border:2px dashed #333; margin-top:20px;">
+    <h2>🎟 Event Ticket</h2>
+    <p><strong>Name:</strong> <span id="tName"></span></p>
+    <p><strong>Email:</strong> <span id="tEmail"></span></p>
+    <p><strong>Ticket PACKAGE :</strong> <span id="tpackage"></span></p>
+    <p><strong>date ordered:</strong> <span id="dateordered"></span></p>
+    <p><strong>Ticket ID:</strong> <span id="ticketID"></span></p>
+  </div>
+</section>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>Email: victor@example.com</p>
+  </section>
+
+    <script>
+  function buyTicket(e) {
+    e.preventDefault();
+    const name = document.getElementById('name').value;
+    const email = document.getElementById('email').value;
+    const ticketpackage = document.getElementById('ticketpackage').value;
+    const dateordered = document.getElementById('dateordered').value;
+  
+
+    if (!name || !email || !ticketpackage || dateordered) {
+      alert("Please fill all fields.");
+      return;
+    }
+
+    // Redirect to payment page with user info
+    const params = new URLSearchParams({
+      name: name,
+      email: email,
+      ticketpackage: ticketpackage,
+      dateordered: dateordered
+    });
+    window.location.href = "payment.html?" + params.toString();
+  }
+</script>
+</body>
+</html>
