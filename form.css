@@ -94,4 +94,10 @@ button:hover {
 
 #ticket h2 {
   color: #007BFF;
+
+}
+
+.container{
+  width: 90%
+  max-width: 1000px:
 }
