@@ -76,6 +76,13 @@ button {
   transition: background 0.3s;
 }
 
+h2 {
+  color: #007BFF;
+  text-align: center;
+  margin-top: 40px;
+
+}
+
 button:hover {
   background: #0056b3;
 }
@@ -103,6 +110,7 @@ button:hover {
   width: 80%
   max-width: 950px:
 }
+
 
 
 
